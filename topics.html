@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tüm Konular | BioVolvox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header" class="scrolled">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <span class="logo-icon"></span>
+                    BioVolvox
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="topics.html">Konular</a></li>
+                    <li><a href="#">Videolar</a></li>
+                    <li><a href="#">Hakkımızda</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 120px;">
+        <h1 style="font-size: 3rem; margin-bottom: 3rem;">Biyoloji Konuları</h1>
+        
+        <div class="topics-grid">
+            <a href="article-cell.html" class="topic-card glass">
+                <img src="images/cell.png" alt="Hücre Biyolojisi" class="topic-img">
+                <div class="topic-info">
+                    <h3>Hücre Biyolojisi</h3>
+                    <p>Hücre zarı, organeller ve hücelerin gizli mimarisi.</p>
+                </div>
+            </a>
+            <a href="article-dna.html" class="topic-card glass">
+                <img src="images/dna.png" alt="Genetik" class="topic-img">
+                <div class="topic-info">
+                    <h3>Genetik</h3>
+                    <p>Kalıtımın temel prensipleri ve moleküler genetik.</p>
+                </div>
+            </a>
+            <a href="article-ecology.html" class="topic-card glass">
+                <img src="images/ecology.png" alt="Ekoloji" class="topic-img">
+                <div class="topic-info">
+                    <h3>Ekoloji</h3>
+                    <p>Ekosistemlerin işleyişi ve küresel çevre dinamikleri.</p>
+                </div>
+            </a>
+            <a href="article-evolution.html" class="topic-card glass">
+                <img src="images/evolution.png" alt="Evrim" class="topic-img">
+                <div class="topic-info">
+                    <h3>Evrim</h3>
+                    <p>Doğal seçilimden modern evrimsel senteze kadar her şey.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <footer style="padding: 4rem 0; text-align: center;">
+        <div class="container">
+            <p style="color: var(--text-muted);">© 2026 BioVolvox. Geleceğin Biyologları İçin.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

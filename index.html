@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioVolvox | İnteraktif Biyoloji Dünyası</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <span class="logo-icon"></span>
+                    BioVolvox
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="topics.html">Konular</a></li>
+                    <li><a href="#">Videolar</a></li>
+                    <li><a href="#">Hakkımızda</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Yaşamı Keşfetmeye Hazır Mısın?</h1>
+            <p>Moleküllerden ekosistemlere, biyolojinin büyüleyici dünyasını profesyonel makaleler ve etkileşimli videolarla keşfedin.</p>
+            <a href="topics.html" class="btn btn-primary">Öğrenmeye Başla</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title">Popüler Konular</h2>
+        
+        <div class="topics-grid">
+            <a href="article-cell.html" class="topic-card glass">
+                <img src="images/cell.png" alt="Hücre Biyolojisi" class="topic-img">
+                <div class="topic-info">
+                    <h3>Hücre Biyolojisi</h3>
+                    <p>Yaşamın temel birimi olan hücrelerin yapısını ve işlevlerini derinlemesine inceleyin.</p>
+                </div>
+            </a>
+
+            <a href="article-dna.html" class="topic-card glass">
+                <img src="images/dna.png" alt="Genetik ve Kalıtım" class="topic-img">
+                <div class="topic-info">
+                    <h3>Genetik ve Kalıtım</h3>
+                    <p>DNA'nın gizemini ve özelliklerin nesilden nesile nasıl aktarıldığını keşfedin.</p>
+                </div>
+            </a>
+
+            <a href="article-ecology.html" class="topic-card glass">
+                <img src="images/ecology.png" alt="Ekoloji ve Çevre" class="topic-img">
+                <div class="topic-info">
+                    <h3>Ekoloji ve Çevre</h3>
+                    <p>Doğal dengeler, biyomlar ve sürdürülebilir bir gelecek için ekosistemleri anlayın.</p>
+                </div>
+            </a>
+
+            <a href="article-evolution.html" class="topic-card glass">
+                <img src="images/evolution.png" alt="Evrimsel Biyoloji" class="topic-img">
+                <div class="topic-info">
+                    <h3>Evrimsel Biyoloji</h3>
+                    <p>Türlerin kökeni ve yaşamın milyarlarca yıllık değişim serüvenine tanıklık edin.</p>
+                </div>
+            </a>
+        </div>
+
+        <section class="newsletter glass" style="padding: 3rem; text-align: center; margin-bottom: 4rem;">
+            <h2>Haftalık Bilim Bülteni</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Yeni konular ve videolar eklendiğinde ilk siz haberdar olun.</p>
+            <form style="display: flex; gap: 1rem; justify-content: center; max-width: 500px; margin: 0 auto;">
+                <input type="email" placeholder="E-posta adresiniz" style="flex: 1; padding: 0.8rem; border-radius: 12px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                <button type="submit" class="btn btn-primary">Abone Ol</button>
+            </form>
+        </section>
+    </main>
+
+    <footer style="padding: 4rem 0; border-top: 1px solid var(--glass-border); text-align: center;">
+        <div class="container">
+            <a href="#" class="logo" style="justify-content: center; margin-bottom: 1rem;">
+                <span class="logo-icon"></span>
+                BioVolvox
+            </a>
+            <p style="color: var(--text-muted);">© 2026 BioVolvox. Geleceğin Biyologları İçin.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
